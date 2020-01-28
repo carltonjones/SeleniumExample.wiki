@@ -22,6 +22,10 @@ Open the .sln (solution) file with the Visual Studio edition installed earlier
 Add Test Explorer window to your Visual Studio window
 ![](https://i.imgur.com/zgsdcAT.jpg)
 
+Add the Nunit Runner extension to your Visual Studio
+![](https://i.imgur.com/ao8yLSm.jpg)
+![](https://i.imgur.com/7HHDtu9.jpg)
+
 Build the project
 ![](https://i.imgur.com/Iw2qVKY.jpg)
 
