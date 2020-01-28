@@ -1,1 +1,1 @@
-Welcome to the SeleniumExample wiki!
+Go here to learn how to run the project - https://github.com/carltonjones/SeleniumExample/wiki/Setting-Up-the-Project!
