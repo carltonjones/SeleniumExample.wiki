@@ -22,5 +22,11 @@ Open the .sln (solution) file with the Visual Studio edition installed earlier
 Add Test Explorer window to your Visual Studio window
 ![](https://i.imgur.com/zgsdcAT.jpg)
 
+Build the project
+![](https://i.imgur.com/Iw2qVKY.jpg)
+
+Run the tests
+![](https://i.imgur.com/hy6hLsZ.jpg)
+
 
 
