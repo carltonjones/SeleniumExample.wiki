@@ -19,5 +19,8 @@ Unzip project to a folder on your computer
 Open the .sln (solution) file with the Visual Studio edition installed earlier
 ![](https://i.imgur.com/X5f71ZU.jpg)
 
+Add Test Explorer window to your Visual Studio window
+![](https://i.imgur.com/zgsdcAT.jpg)
+
 
 
