@@ -1,4 +1,4 @@
-IDE used in demo - 
+IDE - Visual Studio Community Edition - 
 https://visualstudio.microsoft.com/vs/community/
 
 Project found at:
