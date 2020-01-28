@@ -26,7 +26,5 @@ Build the project
 ![](https://i.imgur.com/Iw2qVKY.jpg)
 
 Run the tests
-![](https://i.imgur.com/hy6hLsZ.jpg)
-
-
+![](https://i.imgur.com/zY8W9Qz.jpg)
 
