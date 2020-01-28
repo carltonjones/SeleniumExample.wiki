@@ -11,7 +11,7 @@ https://github.com/alexandervantrijffel/SeleniumExample
 # GETTING STARTED:
 
 Download project as a .zip file
-<blockquote class="imgur-embed-pub" lang="en" data-id="NJmGrCM"><a href="//imgur.com/NJmGrCM">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+https://i.imgur.com/NJmGrCM.jpg
 
 
 Unzip project to a folder on your computer
