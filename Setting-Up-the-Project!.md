@@ -11,7 +11,7 @@ https://github.com/alexandervantrijffel/SeleniumExample
 # GETTING STARTED:
 
 Download project as a .zip file
-![](https://imgur.com/NJmGrCM)
+![alt](https://imgur.com/NJmGrCM)
 
 
 Unzip project to a folder on your computer
